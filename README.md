@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Rokhbin
 
-<!--
-**Rokhbin/Rokhbin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Architect, White Hat Hacker, and Information Security Specialist.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 23+ years of software development experience
+- Information Security Specialist
+- White Hat Hacker
+- PHP Developer
+- Golang Developer
+- JavaScript Developer
+- Linux Administrator
+- Qt Developer
+
+## Technologies
+
+- PHP
+- Go
+- JavaScript
+- Qt
+- Linux
+- MySQL
+- PostgreSQL
+- Redis
+- Nginx
+
+## Interests
+
+- Cyber Security
+- Software Architecture
+- Linux Infrastructure
+- DevOps
+- Open Source
